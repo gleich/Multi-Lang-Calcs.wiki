@@ -1,0 +1,2 @@
+Welcome to the Highschool_Help wiki!
+Over the next couple of years of high school and college, I will make calculators that will help me with my homework. Feel free to download and use any of the ones that I've created!
